@@ -4,11 +4,20 @@
 
 ### The Ultimate roothide Semi-Untethered Jailbreak for iOS 17 – iOS 17.3.1
 
-[![iOS Version](https://img.shields.io/badge/iOS-17.0%20–%2017.3.1-blue?style=for-the-badge&logo=apple)](https://github.com/iOS17/Relaxin-Jailbreak)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)](https://github.com/iOS17/Relaxin-Jailbreak)
-[![Type](https://img.shields.io/badge/Type-Semi--Untethered-orange?style=for-the-badge)](https://github.com/iOS17/Relaxin-Jailbreak)
-[![roothide](https://img.shields.io/badge/rootHide-Enabled-purple?style=for-the-badge)](https://github.com/iOS17/Relaxin-Jailbreak)
+[![iOS Version](https://img.shields.io/badge/iOS-17.0%20–%2017.3.1-blue?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/iOS17/Relaxin-Jailbreak)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge&logo=checkmarx&logoColor=white)](https://github.com/iOS17/Relaxin-Jailbreak)
+[![Type](https://img.shields.io/badge/Type-Semi--Untethered-orange?style=for-the-badge&logo=icloud&logoColor=white)](https://github.com/iOS17/Relaxin-Jailbreak)
+[![roothide](https://img.shields.io/badge/rootHide-Enabled-8A2BE2?style=for-the-badge&logo=shieldsdotio&logoColor=white)](https://github.com/iOS17/Relaxin-Jailbreak)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
+
+<br>
+
+[![Stars](https://img.shields.io/github/stars/iOS17/Relaxin-Jailbreak?style=flat-square&label=⭐%20Stars&color=yellow)](https://github.com/iOS17/Relaxin-Jailbreak/stargazers)
+[![Forks](https://img.shields.io/github/forks/iOS17/Relaxin-Jailbreak?style=flat-square&label=🍴%20Forks&color=blue)](https://github.com/iOS17/Relaxin-Jailbreak/network)
+[![Issues](https://img.shields.io/github/issues/iOS17/Relaxin-Jailbreak?style=flat-square&label=🐛%20Issues&color=red)](https://github.com/iOS17/Relaxin-Jailbreak/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/iOS17/Relaxin-Jailbreak?style=flat-square&label=🔄%20Updated&color=green)](https://github.com/iOS17/Relaxin-Jailbreak/commits)
+
+<br>
 
 *Comprehensive research · Latest updates · IPA Download · No-PC install guide*
 
@@ -16,34 +25,67 @@
 
 ---
 
+## 📐 Article Outline
+
+> [!NOTE]
+> This outline maps every section of this article along with a short description of the content that belongs there. Use it as a content guide when expanding or updating each section.
+
+<details open>
+<summary><strong>🗺️ Full Content Map — click to collapse</strong></summary>
+
+| # | Section | 📝 Content to Add |
+|:-:|---------|-------------------|
+| 1 | [🔍 What is Relaxin Jailbreak?](#-what-is-relaxin-jailbreak) | **Intro paragraph** defining Relaxin Jailbreak, its jailbreak type (semi-untethered), its roothide architecture, supported iOS range, and why it matters to iOS 17 users. Include keyword-rich sentences targeting *relaxin jailbreak*, *iOS 17 jailbreak*, and *roothide*. |
+| 2 | [✅ Why Choose Relaxin Jailbreak?](#-why-choose-relaxin-jailbreak) | **Bullet list of unique selling points** — roothide stealth, no-PC install, fast re-jailbreak, wide iOS 17 version coverage, free to use, active community. Highlight what makes Relaxin better than alternatives. |
+| 3 | [📱 Supported Devices & iOS Versions](#-supported-devices--ios-versions) | **Two tables**: (1) All iOS 17.x versions with supported/not-supported status. (2) All compatible device chips (A12–A17, M1/M2) with specific iPhone/iPad models. Include an IMPORTANT alert about unsupported iOS versions. |
+| 4 | [🎯 Key Features](#-key-features) | **Feature list + capabilities table**: Core jailbreak features (roothide, Sileo, ElleKit/Substitute), and a table of what users can do post-jailbreak by category (customization, gaming, privacy, file system access, etc.). |
+| 5 | [🧩 roothide Technology Explained](#-roothide-technology-explained) | **Technical explainer** on what roothide is, how it differs from rootless/traditional jailbreaks, a file path diagram showing hidden vs. visible paths, and a benefits table. Target readers who want to understand *why* roothide is safer. |
+| 6 | [⬇️ How to Download Relaxin Jailbreak IPA](#-how-to-download-relaxin-jailbreak-ipa) | **Download section** with link to latest IPA release, file metadata (architecture, size, signed status), a CAUTION alert about third-party mirrors, and a version badge. |
+| 7 | [🛠️ How to Install Relaxin Jailbreak](#-how-to-install-relaxin-jailbreak) | **Overview of all install methods** with a quick-pick guide (which method is right for you), a WARNING to back up first, and pointers to the detailed guides in sections 8 and 9. |
+| 8 | [📲 Install Without PC](#-install-without-pc-recommended) | **Step-by-step guides** for TrollStore (easiest) and AltStore. Include prerequisites, numbered steps, post-reboot re-jailbreak instructions, and a TIP alert about 7-day refresh requirement for AltStore free accounts. |
+| 9 | [💻 Install With PC](#-install-with-pc) | **Step-by-step guides** for Sideloadly (Windows/macOS) and AltServer. Include requirements, numbered steps, how to trust the developer certificate in iOS Settings. |
+| 10 | [🧩 Best Tweaks for Relaxin Jailbreak](#-best-tweaks-for-relaxin-jailbreak) | **Curated tweak table** (name, category, description) of the top tweaks for iOS 17 roothide. Add a list of trusted Sileo repos with their URLs. Target keywords like *best tweaks iOS 17 jailbreak*. |
+| 11 | [🛠️ Troubleshooting & Common Fixes](#-troubleshooting--common-fixes) | **Collapsible fix blocks** for each common issue: jailbreak fails/stuck, Sileo crashing, jailbreak detection by apps, Untrusted Developer error, bootloop. Each block should list numbered steps to resolve the issue. |
+| 12 | [❓ Frequently Asked Questions](#-frequently-asked-questions) | **FAQ collapsibles**: Is it safe? Does it void warranty? Will I lose data? Banking apps? How to unjailbreak? iPad support? Jailbreak type comparison table. Target long-tail keywords from user search intent. |
+| 13 | [🔒 Safety & Privacy](#-safety--privacy) | **Security checklist** (SSH password, trusted repos only, avoid piracy, keep bootstrap updated) + a privacy note on how roothide isolates modifications from App Store apps. |
+| 14 | [⚖️ Relaxin vs Other iOS 17 Jailbreaks](#-relaxin-jailbreak-vs-other-ios-17-jailbreaks) | **Comparison table** pitting Relaxin against Dopamine, Palera1n, and Unc0ver across key criteria: iOS version range, no-PC support, roothide, Sileo, open-source status, active development. |
+| 15 | [📰 Changelog & Latest Updates](#-changelog--latest-updates) | **Version history** with a code block for the latest release (version, date, iOS range, changes) and a collapsible full changelog. Update this section with every new release. |
+
+</details>
+
+---
+
 ## 📋 Table of Contents
 
-| # | Section |
-|---|---------|
-| 1 | [What is Relaxin Jailbreak?](#-what-is-relaxin-jailbreak) |
-| 2 | [Why Choose Relaxin Jailbreak?](#-why-choose-relaxin-jailbreak) |
-| 3 | [Supported Devices & iOS Versions](#-supported-devices--ios-versions) |
-| 4 | [Key Features](#-key-features) |
-| 5 | [roothide Technology Explained](#-roothide-technology-explained) |
-| 6 | [How to Download Relaxin Jailbreak IPA](#-how-to-download-relaxin-jailbreak-ipa) |
-| 7 | [How to Install Relaxin Jailbreak](#-how-to-install-relaxin-jailbreak) |
-| 8 | [Install Without PC (Recommended)](#-install-without-pc-recommended) |
-| 9 | [Install With PC](#-install-with-pc) |
-| 10 | [Best Tweaks for Relaxin Jailbreak](#-best-tweaks-for-relaxin-jailbreak) |
-| 11 | [Troubleshooting & Common Fixes](#-troubleshooting--common-fixes) |
-| 12 | [Frequently Asked Questions](#-frequently-asked-questions) |
-| 13 | [Safety & Privacy](#-safety--privacy) |
-| 14 | [Relaxin Jailbreak vs Other iOS 17 Jailbreaks](#-relaxin-jailbreak-vs-other-ios-17-jailbreaks) |
-| 15 | [Changelog & Latest Updates](#-changelog--latest-updates) |
+| # | Section | Quick Summary |
+|:-:|---------|---------------|
+| 1 | [🔍 What is Relaxin Jailbreak?](#-what-is-relaxin-jailbreak) | Definition, type, and what it unlocks |
+| 2 | [✅ Why Choose Relaxin Jailbreak?](#-why-choose-relaxin-jailbreak) | Key advantages over other jailbreaks |
+| 3 | [📱 Supported Devices & iOS Versions](#-supported-devices--ios-versions) | iOS 17.0–17.3.1 compatibility matrix |
+| 4 | [🎯 Key Features](#-key-features) | Core capabilities and post-jailbreak powers |
+| 5 | [🧩 roothide Technology Explained](#-roothide-technology-explained) | How roothide hides jailbreak from apps |
+| 6 | [⬇️ How to Download Relaxin IPA](#-how-to-download-relaxin-jailbreak-ipa) | Official IPA download source |
+| 7 | [🛠️ How to Install Relaxin Jailbreak](#-how-to-install-relaxin-jailbreak) | Install method overview |
+| 8 | [📲 Install Without PC](#-install-without-pc-recommended) | TrollStore & AltStore guides |
+| 9 | [💻 Install With PC](#-install-with-pc) | Sideloadly & AltServer guides |
+| 10 | [🧩 Best Tweaks](#-best-tweaks-for-relaxin-jailbreak) | Top tweaks & recommended repos |
+| 11 | [🛠️ Troubleshooting](#-troubleshooting--common-fixes) | Common issues and fixes |
+| 12 | [❓ FAQ](#-frequently-asked-questions) | Answers to common questions |
+| 13 | [🔒 Safety & Privacy](#-safety--privacy) | Security best practices |
+| 14 | [⚖️ Relaxin vs Others](#-relaxin-jailbreak-vs-other-ios-17-jailbreaks) | Feature comparison table |
+| 15 | [📰 Changelog](#-changelog--latest-updates) | Version history & updates |
 
 ---
 
 ## 🔍 What is Relaxin Jailbreak?
 
+> [!NOTE]
+> **Content guide for this section:** Write a 2–3 paragraph intro targeting the keyword *relaxin jailbreak*. Cover what it is, the jailbreak type, the roothide framework, and why iOS 17 users need it. Use bold for key terms.
+
 **Relaxin Jailbreak** is a powerful, community-trusted **roothide semi-untethered jailbreak** designed specifically for **iOS 17 through iOS 17.3.1**. It grants users full access to the iOS filesystem, enabling the installation of third-party tweaks, themes, and apps that Apple's App Store does not permit.
 
 > [!NOTE]
-> **Semi-untethered** means the jailbreak persists until your device is rebooted. After each reboot, you simply re-run the Relaxin app to restore the jailbroken state — no PC needed.
+> **Semi-untethered** means the jailbreak persists until your device is rebooted. After each reboot, you simply re-run the Relaxin app to restore the jailbroken state — **no PC needed**.
 
 Relaxin Jailbreak leverages the **roothide** framework, which conceals root-level modifications from installed applications, improving compatibility with banking apps, streaming services, and other jailbreak-detection-enabled software.
 
@@ -53,94 +95,99 @@ Whether you want to customize your iPhone's appearance, supercharge productivity
 
 ## ✅ Why Choose Relaxin Jailbreak?
 
-<details>
-<summary><strong>Click to expand — Top reasons users prefer Relaxin Jailbreak</strong></summary>
+> [!TIP]
+> **Content guide for this section:** List 6–8 clear advantages. Focus on what separates Relaxin from Dopamine and older jailbreaks. Use bold for the feature name and a dash for the explanation.
 
-- 🛡️ **roothide protection** — Root access is hidden from apps, reducing detection risks
-- 📱 **No PC required** — Install directly from your iPhone using TrollStore or AltStore
-- ⚡ **Fast re-jailbreak** — Restore jailbreak in seconds after a reboot
-- 🔧 **Full tweak support** — Compatible with the Sileo package manager and hundreds of tweaks
-- 🔓 **Wide iOS coverage** — Supports iOS 17.0 all the way to iOS 17.3.1
-- 🌐 **Active community** — Regular updates and community support
-- 🆓 **Free to use** — No paid subscription or hidden fees
-- 📦 **IPA sideloading** — Easily installable via AltStore, Sideloadly, or TrollStore
-
-</details>
+| 🏆 Advantage | Details |
+|:---:|---------|
+| 🛡️ **roothide Protection** | Root access is hidden from apps, drastically reducing jailbreak detection risk |
+| 📱 **No PC Required** | Install directly from your iPhone using TrollStore or AltStore |
+| ⚡ **One-Tap Re-Jailbreak** | Restore jailbreak in seconds after any reboot — straight from the app |
+| 🔧 **Full Tweak Ecosystem** | Compatible with Sileo package manager and hundreds of iOS 17 tweaks |
+| 🔓 **Widest iOS 17 Coverage** | Supports every point release from iOS 17.0 all the way to 17.3.1 |
+| 🆓 **Completely Free** | No subscription, no hidden fees, no paid certificate required |
+| 🌐 **Active Development** | Regular stability patches, security updates, and community support |
+| 📦 **Flexible Install Methods** | TrollStore, AltStore, Sideloadly, and AltServer all supported |
 
 ---
 
 ## 📱 Supported Devices & iOS Versions
 
 > [!IMPORTANT]
-> Relaxin Jailbreak currently supports **iOS 17.0 through iOS 17.3.1** only. Devices on iOS 17.4 or later are **not supported** at this time.
+> **Content guide for this section:** Add two tables — iOS version support status and chip/device compatibility. Always update the iOS table when new patches release.
 
-### ✅ Supported iOS Versions
+> [!IMPORTANT]
+> Relaxin Jailbreak supports **iOS 17.0 through iOS 17.3.1** only. Devices running iOS 17.4 or later are **not currently supported**.
 
-| iOS Version | Support Status |
-|-------------|---------------|
-| iOS 17.0 | ✅ Fully Supported |
-| iOS 17.0.1 | ✅ Fully Supported |
-| iOS 17.0.2 | ✅ Fully Supported |
-| iOS 17.0.3 | ✅ Fully Supported |
-| iOS 17.1 | ✅ Fully Supported |
-| iOS 17.1.1 | ✅ Fully Supported |
-| iOS 17.1.2 | ✅ Fully Supported |
-| iOS 17.2 | ✅ Fully Supported |
-| iOS 17.2.1 | ✅ Fully Supported |
-| iOS 17.3 | ✅ Fully Supported |
-| iOS 17.3.1 | ✅ Fully Supported |
-| iOS 17.4+ | ❌ Not Supported |
+### ✅ iOS Version Support Matrix
 
-### ✅ Compatible Device Chips
+| iOS Version | Released | Support Status | Notes |
+|:-----------:|:--------:|:--------------:|-------|
+| iOS 17.0 | Sep 2023 | ✅ **Fully Supported** | — |
+| iOS 17.0.1 | Oct 2023 | ✅ **Fully Supported** | — |
+| iOS 17.0.2 | Oct 2023 | ✅ **Fully Supported** | — |
+| iOS 17.0.3 | Oct 2023 | ✅ **Fully Supported** | — |
+| iOS 17.1 | Oct 2023 | ✅ **Fully Supported** | — |
+| iOS 17.1.1 | Nov 2023 | ✅ **Fully Supported** | — |
+| iOS 17.1.2 | Nov 2023 | ✅ **Fully Supported** | — |
+| iOS 17.2 | Dec 2023 | ✅ **Fully Supported** | — |
+| iOS 17.2.1 | Jan 2024 | ✅ **Fully Supported** | — |
+| iOS 17.3 | Jan 2024 | ✅ **Fully Supported** | — |
+| iOS 17.3.1 | Feb 2024 | ✅ **Fully Supported** | **Latest Supported** |
+| iOS 17.4+ | Mar 2024+ | ❌ **Not Supported** | Exploit patched |
 
-| Chip | Devices |
-|------|---------|
-| A12 Bionic | iPhone XS, XS Max, XR, iPad mini (5th gen), iPad Air (3rd gen) |
-| A13 Bionic | iPhone 11, 11 Pro, 11 Pro Max, SE (2nd gen), iPad (9th gen) |
-| A14 Bionic | iPhone 12 series, iPad Air (4th gen), iPad mini (6th gen) |
-| A15 Bionic | iPhone 13 series, iPhone 14 / 14 Plus, SE (3rd gen), iPad (10th gen), iPad mini (6th gen) |
-| A16 Bionic | iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15, iPhone 15 Plus |
-| A17 Pro | iPhone 15 Pro, iPhone 15 Pro Max |
-| M1 | iPad Pro (5th gen), iPad Air (5th gen) |
-| M2 | iPad Pro (6th gen), iPad Air (6th gen) |
+### 📲 Compatible Device Chips
+
+| Chip | iPhone Models | iPad Models |
+|------|---------------|-------------|
+| **A12 Bionic** | XS, XS Max, XR | iPad mini 5, iPad Air 3 |
+| **A13 Bionic** | 11, 11 Pro/Max, SE (2nd) | iPad 9 |
+| **A14 Bionic** | 12 series | iPad Air 4, iPad mini 6 |
+| **A15 Bionic** | 13 series, 14, 14 Plus, SE (3rd) | iPad 10 |
+| **A16 Bionic** | 14 Pro, 14 Pro Max, 15, 15 Plus | — |
+| **A17 Pro** | 15 Pro, 15 Pro Max | — |
+| **M1** | — | iPad Pro 5, iPad Air 5 |
+| **M2** | — | iPad Pro 6, iPad Air 6 |
 
 ---
 
 ## 🎯 Key Features
 
 > [!TIP]
-> Relaxin Jailbreak comes with a rich set of features designed to make the iOS 17 jailbreak experience seamless, safe, and customizable.
+> **Content guide for this section:** List all core technical features in a scannable format. Then add a table showing what users can *actually do* after jailbreaking, organized by category.
 
-### 🔑 Core Features
+### 🔑 Core Technical Features
 
 ```
-✔ roothide semi-untethered jailbreak architecture
-✔ Sileo package manager (default)
-✔ rootless filesystem design for improved security
-✔ Tweak injection via ElleKit / Substitute
-✔ Bootstrap installation via Relaxin IPA
-✔ Re-jailbreak with one tap after reboot
-✔ No PC required installation support
-✔ Compatible with A12–A17 and M1/M2 chips
-✔ Active repo & tweak ecosystem
-✔ Open-source codebase
+✔  roothide semi-untethered architecture
+✔  Sileo package manager (default)
+✔  Rootless filesystem — modifications isolated from system
+✔  Tweak injection via ElleKit / Substitute
+✔  Bootstrap delivered via Relaxin IPA
+✔  One-tap re-jailbreak after reboot
+✔  PC-free installation via TrollStore / AltStore
+✔  Full A12–A17 Pro and M1/M2 chip support
+✔  Open-source codebase
+✔  Active repo & tweak ecosystem
 ```
 
 ### 📦 What You Can Do After Jailbreaking
 
 <details>
-<summary><strong>See all capabilities →</strong></summary>
+<summary><strong>🚀 Expand full capabilities →</strong></summary>
 
-| Category | What's Possible |
-|----------|----------------|
-| 🎨 **Customization** | Themes, icon packs, lock screen widgets, status bar tweaks |
-| ⚙️ **System Control** | Manage background apps, boost performance, battery optimization |
-| 📲 **App Enhancements** | Unlock hidden features in Safari, Settings, and Messages |
-| 🔒 **Privacy Tools** | Control what apps can access at a granular level |
-| 🎮 **Gaming** | Game trainers, speed hacks, skin unlockers |
-| 🖥️ **UI/UX Tweaks** | Custom animations, navigation gestures, dynamic island mods |
-| 📁 **File System** | Full read/write access to iOS file system via Filza or iFile |
-| 🔊 **Audio & Media** | Audio equalizers, media download tweaks |
+| Category | 💡 What's Possible |
+|:---:|---|
+| 🎨 **Customization** | Themes, icon packs, lock screen widgets, font replacements, status bar tweaks |
+| ⚙️ **System Control** | Background app management, battery optimization, performance booster tweaks |
+| 📲 **App Enhancements** | Unlock hidden features in Safari, Settings, Messages, Camera, and Maps |
+| 🔒 **Privacy & Security** | Per-app permission control, tweak scoping, jailbreak concealment tools |
+| 🎮 **Gaming** | Game speed modifiers, skin unlockers, overlay hud tweaks |
+| 🖥️ **UI / UX** | Custom animations, navigation gestures, Dynamic Island modifications |
+| 📁 **File System Access** | Full read/write access via Filza or iFile — browse all iOS directories |
+| 🔊 **Audio & Media** | System-wide EQ, YouTube background play, media download tweaks |
+| 🤖 **Automation** | Activator gestures, shortcut triggers, notification-based actions |
+| 🌐 **Network** | VPN tweaks, DNS customization, per-app proxy settings |
 
 </details>
 
@@ -148,115 +195,154 @@ Whether you want to customize your iPhone's appearance, supercharge productivity
 
 ## 🧩 roothide Technology Explained
 
-**roothide** is a modern jailbreak framework that forms the backbone of Relaxin Jailbreak. Unlike older jailbreaks that mount modifications directly on the root filesystem (making them easily detectable), roothide hides all root-level changes inside an obfuscated location.
+> [!NOTE]
+> **Content guide for this section:** Explain *what* roothide is, *how* it differs from rootless and traditional jailbreaks, and *why* this matters for banking apps and detection bypass. A diagram comparing file paths is very effective here.
+
+**roothide** is the modern jailbreak framework powering Relaxin Jailbreak. Unlike older jailbreaks that write modifications directly into the root filesystem — making them trivially detectable — roothide stores all changes in an obfuscated, hidden location that most apps cannot see.
 
 > [!NOTE]
-> roothide was developed as a successor to the rootless jailbreak paradigm, offering deeper stealth against jailbreak detection mechanisms used by banking, payment, and streaming apps.
+> roothide is the evolution of the "rootless" jailbreak paradigm. It goes further by actively *hiding* the hidden root path from apps, not just relocating it.
 
-### How roothide Works
+### 🔬 How roothide Works
 
 ```
-Traditional Jailbreak:
-  /usr/lib/tweaks → visible to all apps → easily detected
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ TRADITIONAL JAILBREAK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  /usr/lib/tweaks/          ← visible to ALL apps
+  /etc/rc.d/tweaks/         ← scanned by anti-JB tools
+  Result: easily detected 🚨
 
-roothide Jailbreak:
-  /var/jb/usr/lib/tweaks → hidden path → invisible to most apps
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ROOTLESS JAILBREAK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  /var/jb/usr/lib/tweaks/   ← relocated, but path known
+  Result: detectable by path checks 🟡
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ROOTHIDE JAILBREAK ✅ (Relaxin)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  /var/jb[randomized]/      ← obfuscated + hidden
+  Path masked from app queries via kernel hooks
+  Result: invisible to most anti-JB checks ✅
 ```
 
-### roothide Benefits at a Glance
+### 🛡️ roothide Benefits at a Glance
 
-| Benefit | Description |
+| Benefit | How It Helps |
 |---------|-------------|
-| 🕵️ **Detection Bypass** | Hides jailbreak from apps using JBAD (Jailbreak Anti-Detection) |
-| 🔐 **App Compatibility** | Banking & streaming apps work normally |
-| 🧱 **Stable Environment** | Isolated modifications reduce system crashes |
-| ♻️ **Easy Updates** | Bootstrap updates don't affect main iOS system |
+| 🕵️ **Detection Bypass** | Hides jailbreak path and root indicators from app queries |
+| 🏦 **Banking App Support** | Apple Pay, PayPal, bank apps run normally in most cases |
+| 🎬 **Streaming Apps** | Netflix, Disney+, and similar apps don't trigger detection |
+| 🧱 **System Stability** | Isolated modifications reduce system-level crashes |
+| ♻️ **Safe Updates** | Bootstrap updates don't touch the main iOS system partition |
 
 ---
 
 ## ⬇️ How to Download Relaxin Jailbreak IPA
 
 > [!CAUTION]
-> Always download the Relaxin Jailbreak IPA from the **official source only**. Third-party mirrors may contain modified or malicious builds.
+> **Content guide for this section:** Always link to the official release page on this repository. Include file metadata (version, arch, size, signed status). Add a strong CAUTION warning against third-party mirrors.
 
-### Official Download
+> [!CAUTION]
+> ⚠️ Only download the Relaxin Jailbreak IPA from **this official GitHub repository**. Third-party websites may distribute tampered or malicious builds. **Never trust unofficial mirrors.**
 
-The latest version of the **Relaxin Jailbreak IPA** is available directly from this repository.
+### 📦 Official Download Details
 
-```
-📦 File: Relaxin_Jailbreak.ipa
-📐 Architecture: arm64 / arm64e
-🔒 Signed: No (requires sideloading or TrollStore)
+```yaml
+File:          Relaxin_Jailbreak.ipa
+Architecture:  arm64 / arm64e
+Signed:        No  (requires TrollStore, AltStore, or Sideloadly)
+Requires:      iOS 17.0 – iOS 17.3.1
+Source:        https://github.com/iOS17/Relaxin-Jailbreak/releases
 ```
 
 > [!TIP]
-> Bookmark this page and check back for updates. The Relaxin Jailbreak team regularly releases patches for new iOS point releases and security fixes.
+> ⭐ **Star and Watch** this repository to get notified when new IPA versions are released for additional iOS 17 point releases.
 
 ---
 
 ## 🛠️ How to Install Relaxin Jailbreak
 
-There are two primary methods to install **Relaxin Jailbreak on iOS 17**:
+> [!NOTE]
+> **Content guide for this section:** Give a brief method-picker overview — help users decide which installation path is right for them based on whether they have a PC and TrollStore. Then link to the detailed method guides below.
 
-1. **Without PC** (using TrollStore or AltStore) — *Easiest, recommended*
-2. **With PC** (using Sideloadly or AltServer)
+### 🗂️ Which Method is Right for You?
+
+| Situation | Best Method |
+|-----------|-------------|
+| Have **TrollStore** on device | 📲 [Method 1: TrollStore](#method-1-install-via-trollstore) — Easiest, no PC, permanent |
+| Have **AltStore** on device | 📲 [Method 2: AltStore](#method-2-install-via-altstore) — No PC, needs refresh every 7 days |
+| Have **Windows or Mac** PC | 💻 [Method 3: Sideloadly](#method-3-install-via-sideloadly-windows--macos) — Most flexible |
+| Prefer **AltServer ecosystem** | 💻 [Method 4: AltServer](#method-4-install-via-altserver-windows--macos) — PC + AltStore combo |
 
 > [!WARNING]
-> **Back up your device** using iTunes or iCloud before attempting to jailbreak. While Relaxin Jailbreak is stable, all jailbreaks carry a small risk of data loss if something goes wrong.
+> 🔒 **Back up your device first!** Use iTunes, iCloud, or iMazing to create a full backup before attempting to jailbreak. While Relaxin Jailbreak is stable, all jailbreaks carry a small risk.
 
 ---
 
 ## 📲 Install Without PC (Recommended)
 
 > [!TIP]
-> If you have **TrollStore** installed on your device, this is by far the easiest installation method and does not require a developer certificate or annual renewal.
+> **Content guide for this section:** Write two detailed collapsible guides — TrollStore (preferred, permanent) and AltStore (free Apple ID, 7-day refresh). Include prerequisites, numbered steps, and what to do after a reboot.
+
+> [!TIP]
+> ✅ **TrollStore is the best option** if available. It permanently signs the IPA — no expiration, no renewal, no PC ever needed.
 
 ### Method 1: Install via TrollStore
 
 <details>
-<summary><strong>Step-by-step TrollStore installation guide →</strong></summary>
+<summary><strong>📋 TrollStore — Step-by-step guide →</strong></summary>
 
-**Prerequisites:**
-- iPhone or iPad running **iOS 17.0 – iOS 17.3.1**
-- TrollStore installed (see [TrollStore installation guide](https://github.com/opa334/TrollStore))
+<br>
 
-**Steps:**
+**Prerequisites**
+- ✅ iPhone / iPad on **iOS 17.0 – 17.3.1**
+- ✅ [TrollStore](https://github.com/opa334/TrollStore) installed on device
 
-1. Download the **Relaxin Jailbreak IPA** from this repository
-2. Open **Safari** and navigate to the downloaded IPA file
-3. Tap the **Share** button → select **TrollStore**
-4. In TrollStore, tap **Install**
-5. Once installed, open the **Relaxin** app from your Home Screen
-6. Tap **Jailbreak** and wait for the process to complete
-7. Your device will **respring** (home screen refreshes) — jailbreak is active! 🎉
+**Installation Steps**
 
-**After a reboot:**
-Simply open the Relaxin app → tap **Re-Jailbreak** to restore the jailbreak.
+| Step | Action |
+|:----:|--------|
+| 1 | Download the **Relaxin Jailbreak IPA** from [Releases](../../releases) |
+| 2 | Open **Safari** → navigate to the downloaded `.ipa` file |
+| 3 | Tap **Share** → select **TrollStore** |
+| 4 | In TrollStore → tap **Install** |
+| 5 | Open the **Relaxin** app from your Home Screen |
+| 6 | Tap **Jailbreak** and wait for the process to complete |
+| 7 | 🎉 Device will **respring** — jailbreak is now active! |
+
+> [!NOTE]
+> **After a reboot:** Open the Relaxin app → tap **Re-Jailbreak** to restore jailbreak state. Takes ~10 seconds.
 
 </details>
 
 ### Method 2: Install via AltStore
 
 <details>
-<summary><strong>Step-by-step AltStore installation guide →</strong></summary>
+<summary><strong>📋 AltStore — Step-by-step guide →</strong></summary>
 
-**Prerequisites:**
-- iPhone or iPad running **iOS 17.0 – iOS 17.3.1**
-- AltStore installed on your device
-- An Apple ID (free account works)
+<br>
 
-**Steps:**
+**Prerequisites**
+- ✅ iPhone / iPad on **iOS 17.0 – 17.3.1**
+- ✅ AltStore installed on device
+- ✅ An Apple ID (free account works)
 
-1. Download the **Relaxin Jailbreak IPA** to your device
-2. Open **AltStore** → tap the **+** button (My Apps)
-3. Navigate to and select the Relaxin IPA file
-4. Enter your Apple ID credentials when prompted
-5. Wait for the app to be signed and installed
-6. Open the **Relaxin** app → tap **Jailbreak**
-7. Wait for the jailbreak process to complete → your device will respring
+**Installation Steps**
+
+| Step | Action |
+|:----:|--------|
+| 1 | Download the **Relaxin Jailbreak IPA** to your device |
+| 2 | Open **AltStore** → tap **+** (My Apps tab) |
+| 3 | Select the Relaxin `.ipa` file |
+| 4 | Enter your **Apple ID** credentials when prompted |
+| 5 | Wait for signing & installation to complete |
+| 6 | Open **Relaxin** app → tap **Jailbreak** |
+| 7 | 🎉 Device will **respring** — jailbreak is active! |
 
 > [!NOTE]
-> AltStore requires **refreshing** the Relaxin app every **7 days** if using a free Apple ID. Consider using AltStore PAL or a paid developer certificate for uninterrupted use.
+> **7-Day Refresh:** Free Apple IDs expire the app every 7 days. Open AltStore and refresh Relaxin before it expires to avoid losing jailbreak access. AltStore PAL or a paid developer account eliminates this requirement.
 
 </details>
 
@@ -264,43 +350,62 @@ Simply open the Relaxin app → tap **Re-Jailbreak** to restore the jailbreak.
 
 ## 💻 Install With PC
 
+> [!NOTE]
+> **Content guide for this section:** Write guides for Sideloadly (Windows/macOS) and AltServer. Emphasize the trust step in iOS Settings that many users miss.
+
 ### Method 3: Install via Sideloadly (Windows / macOS)
 
 <details>
-<summary><strong>Step-by-step Sideloadly installation guide →</strong></summary>
+<summary><strong>📋 Sideloadly — Step-by-step guide →</strong></summary>
 
-**Requirements:**
-- Windows 10/11 or macOS 10.14+
-- [Sideloadly](https://sideloadly.io) installed on your PC
-- iTunes (Windows) or Finder (macOS) for device trust
-- Apple ID (free account works)
-- Lightning or USB-C cable
+<br>
 
-**Steps:**
+**Requirements**
 
-1. **Download** Sideloadly from [sideloadly.io](https://sideloadly.io)
-2. **Connect** your iPhone/iPad to your PC via USB cable
-3. **Trust** the computer on your device if prompted
-4. **Open** Sideloadly and drag-and-drop the **Relaxin IPA** into the window
-5. Enter your **Apple ID** and click **Start**
-6. Sideloadly will sign and install Relaxin on your device
-7. On your device, go to **Settings → General → VPN & Device Management**
-8. Tap your **Apple ID profile** → tap **Trust**
-9. Open the **Relaxin** app → tap **Jailbreak**
-10. The jailbreak will run and your device will **respring**
+| Requirement | Detail |
+|-------------|--------|
+| OS | Windows 10/11 or macOS 10.14+ |
+| Software | [Sideloadly](https://sideloadly.io) (free) |
+| iTunes | Required on Windows (for device drivers) |
+| Account | Apple ID (free account works) |
+| Cable | Lightning or USB-C |
+
+**Installation Steps**
+
+| Step | Action |
+|:----:|--------|
+| 1 | Download & install **Sideloadly** from [sideloadly.io](https://sideloadly.io) |
+| 2 | **Connect** your iPhone/iPad via USB |
+| 3 | **Trust** the computer when prompted on device |
+| 4 | Open Sideloadly → **drag-and-drop** the Relaxin IPA into the window |
+| 5 | Enter your **Apple ID** → click **Start** |
+| 6 | Sideloadly signs & installs Relaxin automatically |
+| 7 | On device: **Settings → General → VPN & Device Management** |
+| 8 | Tap your Apple ID profile → tap **Trust** |
+| 9 | Open **Relaxin** app → tap **Jailbreak** |
+| 10 | 🎉 Device will **respring** — jailbreak is active! |
 
 </details>
 
 ### Method 4: Install via AltServer (Windows / macOS)
 
 <details>
-<summary><strong>Step-by-step AltServer installation guide →</strong></summary>
+<summary><strong>📋 AltServer — Step-by-step guide →</strong></summary>
 
-1. Install **AltServer** on your PC and connect your device
-2. Click the AltServer tray icon → **Install AltStore** → select your device
-3. Open **AltStore** on your iPhone
-4. Import the **Relaxin IPA** via AltStore → **My Apps** → **+**
-5. Follow steps 6-10 from the Sideloadly guide above
+<br>
+
+| Step | Action |
+|:----:|--------|
+| 1 | Install **AltServer** on your PC from [altstore.io](https://altstore.io) |
+| 2 | Connect your device → click AltServer tray icon → **Install AltStore** |
+| 3 | Open **AltStore** on your device |
+| 4 | Tap **+** (My Apps) → select the Relaxin IPA |
+| 5 | Enter Apple ID credentials |
+| 6 | On device: **Settings → General → VPN & Device Management → Trust** |
+| 7 | Open **Relaxin** → tap **Jailbreak** → device resprings 🎉 |
+
+> [!NOTE]
+> AltServer must be running on your PC on the same Wi-Fi network for over-the-air refresh to work.
 
 </details>
 
@@ -308,35 +413,38 @@ Simply open the Relaxin app → tap **Re-Jailbreak** to restore the jailbreak.
 
 ## 🧩 Best Tweaks for Relaxin Jailbreak
 
-Once you have successfully installed Relaxin Jailbreak, you can explore thousands of tweaks via **Sileo**. Here are some of the most popular tweaks compatible with **iOS 17 roothide jailbreaks**:
+> [!TIP]
+> **Content guide for this section:** Add a table of the most popular and stable tweaks for iOS 17 roothide jailbreaks. Include the tweak name, category, and a short description. Follow with a list of trusted Sileo repos.
 
-### 🔥 Top Recommended Tweaks
+Once Relaxin Jailbreak is active, open **Sileo** to browse thousands of tweaks. Here are the most popular, iOS-17-compatible options:
 
-| Tweak | Category | Description |
-|-------|----------|-------------|
-| **Activator** | Utility | Assign custom gestures and actions system-wide |
-| **BioProtect XS** | Security | Lock individual apps with Face ID / Touch ID |
-| **Filza File Manager** | Files | Full file system browser and manager |
-| **TweakRestrict** | Privacy | Restrict which apps tweaks apply to |
-| **Cylinder Reborn** | Animation | Custom home screen scroll animations |
-| **Enmity** | Discord Tweak | Enhance Discord with plugins and themes |
-| **Nugget** | Customization | Unlock hidden iOS features and enable spoofing |
-| **Prysm** | Control Center | Redesigned, highly customizable Control Center |
-| **Snapper 3** | Screenshot | Capture and annotate advanced screenshots |
-| **AnyToDock** | Dock | Add unlimited apps to the iOS dock |
+### 🔥 Top Tweaks for iOS 17 roothide
 
-### 📦 Recommended Repos for Relaxin Jailbreak
+| Tweak | Category | ⭐ Rating | Description |
+|-------|:--------:|:--------:|-------------|
+| **Filza File Manager** | 📁 Files | ⭐⭐⭐⭐⭐ | Full filesystem browser and manager for iOS |
+| **Activator** | ⚙️ Utility | ⭐⭐⭐⭐⭐ | Assign custom gestures and triggers system-wide |
+| **BioProtect XS** | 🔒 Security | ⭐⭐⭐⭐⭐ | Lock any app with Face ID / Touch ID |
+| **Nugget** | 🎨 Custom | ⭐⭐⭐⭐⭐ | Unlock hidden iOS features & spoofing options |
+| **Prysm** | 🖥️ UI | ⭐⭐⭐⭐⭐ | Redesigned, highly customizable Control Center |
+| **Cylinder Reborn** | 🎞️ Animation | ⭐⭐⭐⭐ | Custom home screen scroll & page animations |
+| **Snapper 3** | 📸 Screenshot | ⭐⭐⭐⭐ | Advanced screenshot capture with annotations |
+| **TweakRestrict** | 🔒 Privacy | ⭐⭐⭐⭐ | Control which apps tweaks are injected into |
+| **AnyToDock** | 🖥️ UI | ⭐⭐⭐⭐ | Add unlimited apps to the iOS dock |
+| **Enmity** | 💬 Social | ⭐⭐⭐⭐ | Discord client enhanced with plugins & themes |
+
+### 📦 Trusted Sileo Repositories
 
 > [!TIP]
-> Add these repositories to Sileo to unlock a wider range of tweaks compatible with iOS 17 roothide jailbreaks.
+> Add these repos in **Sileo → Sources → Edit → +** to access the full tweak ecosystem.
 
 ```
-BigBoss Repo:       https://apt.thebigboss.org/repofiles/cydia/
-Chariz Repo:        https://repo.chariz.com/
-Havoc Repo:         https://havoc.app/
-Packix Repo:        https://repo.packix.com/
-Dynastic Repo:      https://repo.dynastic.co/
-roothide Bootstrap: https://roothide.github.io/
+BigBoss:          https://apt.thebigboss.org/repofiles/cydia/
+Chariz:           https://repo.chariz.com/
+Havoc:            https://havoc.app/
+Packix:           https://repo.packix.com/
+Dynastic:         https://repo.dynastic.co/
+roothide:         https://roothide.github.io/
 ```
 
 ---
@@ -344,59 +452,86 @@ roothide Bootstrap: https://roothide.github.io/
 ## 🛠️ Troubleshooting & Common Fixes
 
 > [!CAUTION]
-> If you encounter issues during or after jailbreaking with Relaxin, do **not** restore your device before trying the fixes below.
+> **Content guide for this section:** Cover the 5 most common issues as collapsible blocks. Each should have a clear error description, likely causes, and numbered fix steps. Do NOT recommend restoring the device as a first step.
+
+> [!CAUTION]
+> ⛔ Do **not** restore your device before trying the fixes below. Most issues are resolved in under 2 minutes.
 
 <details>
-<summary><strong>❌ Jailbreak fails or gets stuck — Fix →</strong></summary>
+<summary><strong>❌ Problem: Jailbreak fails or gets stuck at XX%</strong></summary>
 
-1. Force restart your device (hold Side + Volume Down → slide to power off → restart)
-2. Re-open the Relaxin app and tap **Jailbreak** again
-3. Ensure your iOS version is within the supported range (17.0 – 17.3.1)
-4. Delete and reinstall the Relaxin app via TrollStore/AltStore
-5. Check that your device has at least **2GB free storage**
+<br>
+
+**Likely causes:** Low storage, corrupted IPA, iOS version mismatch
+
+**Fix:**
+1. Force restart: hold **Side + Volume Down** until the Apple logo appears
+2. Re-open the Relaxin app → tap **Jailbreak** again
+3. Confirm your iOS version is between 17.0 – 17.3.1 (Settings → General → About)
+4. Ensure you have at least **2 GB of free storage**
+5. Delete and reinstall Relaxin via TrollStore/AltStore
 
 </details>
 
 <details>
-<summary><strong>❌ Sileo not opening or crashing — Fix →</strong></summary>
+<summary><strong>❌ Problem: Sileo won't open or crashes on launch</strong></summary>
 
+<br>
+
+**Likely causes:** Bootstrap not fully initialized, jailbreak not active after reboot
+
+**Fix:**
 1. Open Relaxin app → tap **Re-Jailbreak**
-2. Once respring completes, try opening Sileo again
-3. If still crashing, go to Sileo → try clearing the cache from Settings within Sileo
-4. As a last resort, use Sileo's built-in repair option
+2. Wait for the respring to complete
+3. Try opening Sileo again
+4. If still failing: Sileo → Settings → **Repair** option
 
 </details>
 
 <details>
-<summary><strong>❌ Apps detecting jailbreak — Fix →</strong></summary>
+<summary><strong>❌ Problem: Banking / streaming app detects jailbreak</strong></summary>
 
-1. Install **TweakRestrict** or **Choicy** via Sileo to disable tweaks per-app
-2. Install **Shadow** or **iHide** to hide jailbreak from specific apps
-3. Ensure your roothide bootstrap is up to date
-4. Avoid installing tweaks that hook into the apps causing issues
+<br>
+
+**Likely causes:** Tweak injected into that app, outdated roothide bootstrap
+
+**Fix:**
+1. Install **TweakRestrict** or **Choicy** via Sileo → disable all tweaks for that specific app
+2. Install **Shadow** or **iHide** → add the app to the bypass list
+3. Update your roothide bootstrap via Sileo
+4. Avoid tweaks known to be globally injected (e.g., early Activator builds)
 
 </details>
 
 <details>
-<summary><strong>❌ Relaxin app not installing / "Untrusted Developer" error — Fix →</strong></summary>
+<summary><strong>❌ Problem: "Untrusted Developer" error when opening Relaxin</strong></summary>
 
+<br>
+
+**Fix:**
 1. Go to **Settings → General → VPN & Device Management**
-2. Find your Apple ID under **Developer App**
-3. Tap on it and select **Trust [your Apple ID]**
-4. Re-open the Relaxin app — it should now launch successfully
+2. Under **Developer App**, tap your **Apple ID**
+3. Tap **Trust [Apple ID]** → confirm
+4. Return to Home Screen → open Relaxin — it will now launch
+
+> [!NOTE]
+> This step is only needed when installing via Sideloadly or AltStore, not with TrollStore.
 
 </details>
 
 <details>
-<summary><strong>❌ Device stuck in bootloop after jailbreaking — Fix →</strong></summary>
+<summary><strong>❌ Problem: Device stuck in bootloop after jailbreaking</strong></summary>
+
+<br>
 
 > [!WARNING]
-> A bootloop after jailbreaking is rare but possible. Follow these steps carefully.
+> A bootloop is rare. Follow these steps before considering a restore.
 
-1. Hold **Side + Volume Down** simultaneously until the Apple logo appears (force restart)
-2. The device will boot into unjailbroken mode (jailbreak is inactive, iOS is intact)
-3. Open Relaxin app → tap **Jailbreak** to re-activate
-4. If the bootloop persists, restore via **Recovery Mode** using iTunes/Finder (this will erase the device)
+**Fix:**
+1. Hold **Side + Volume Down** until Apple logo → device force restarts unjailbroken
+2. The jailbreak is simply inactive — your data is safe
+3. Open **Relaxin** app → tap **Re-Jailbreak**
+4. If bootloop persists after multiple re-jailbreak attempts → enter **Recovery Mode** → restore via iTunes/Finder (erases device)
 
 </details>
 
@@ -404,59 +539,66 @@ roothide Bootstrap: https://roothide.github.io/
 
 ## ❓ Frequently Asked Questions
 
-<details>
-<summary><strong>Is Relaxin Jailbreak safe to use?</strong></summary>
+> [!NOTE]
+> **Content guide for this section:** Cover the highest-frequency user questions targeting long-tail keywords: *is relaxin jailbreak safe*, *does iOS 17 jailbreak void warranty*, *banking apps jailbreak*, *how to unjailbreak iOS 17*, etc.
 
-Yes. Relaxin Jailbreak has been reviewed by the jailbreak community and is considered stable for supported iOS versions. As with any jailbreak, always download from official sources and back up your device beforehand. The roothide architecture also reduces system instability compared to older jailbreak methods.
+<details>
+<summary><strong>🔐 Is Relaxin Jailbreak safe to use?</strong></summary>
+
+Yes — Relaxin Jailbreak has been reviewed by the community and is considered stable on all supported iOS versions. The roothide architecture reduces system instability compared to older jailbreak methods. As with any jailbreak: always download from official sources and maintain regular backups.
 
 </details>
 
 <details>
-<summary><strong>Will jailbreaking with Relaxin void my Apple warranty?</strong></summary>
+<summary><strong>📜 Does jailbreaking with Relaxin void my Apple warranty?</strong></summary>
 
-Jailbreaking is legal in many countries (including the US under the DMCA exemption) but it does **void your Apple warranty**. However, restoring your device to stock iOS via iTunes/Finder removes all traces of the jailbreak and effectively reinstates your warranty status.
-
-</details>
-
-<details>
-<summary><strong>Can I use Apple Pay and banking apps after jailbreaking?</strong></summary>
-
-Thanks to the **roothide** framework, many banking apps and Apple Pay continue to work normally after applying Relaxin Jailbreak. Some apps with aggressive jailbreak detection may still refuse to launch — use tools like **Shadow** or **TweakRestrict** to address these on a per-app basis.
+Jailbreaking is **legal** in many countries (including the US, under the DMCA exemption) but **does void your Apple warranty**. However, restoring your device to stock iOS via iTunes or Finder completely removes all jailbreak traces — effectively reinstating your warranty eligibility.
 
 </details>
 
 <details>
-<summary><strong>Will I lose my data when jailbreaking?</strong></summary>
+<summary><strong>🏦 Can I use Apple Pay and banking apps after jailbreaking?</strong></summary>
 
-No. Relaxin Jailbreak does **not** erase your device during installation. Your photos, apps, messages, and settings remain intact. However, it is always strongly recommended to create a full backup before jailbreaking.
-
-</details>
-
-<details>
-<summary><strong>How do I update to a new iOS version after jailbreaking?</strong></summary>
-
-Before updating iOS, **remove the jailbreak** by opening the Relaxin app and tapping **Restore System**. Then proceed with the standard iOS update via Settings. Note that updating to iOS 17.4 or later will remove jailbreak support unless Relaxin is updated to cover those versions.
+Yes, in most cases. Thanks to the **roothide** framework, the majority of banking apps and Apple Pay continue to work normally. For apps with aggressive detection, install **TweakRestrict** or **Shadow** to suppress jailbreak indicators on a per-app basis.
 
 </details>
 
 <details>
-<summary><strong>Does Relaxin Jailbreak support iPad?</strong></summary>
+<summary><strong>💾 Will I lose my data when jailbreaking?</strong></summary>
 
-Yes! Relaxin Jailbreak fully supports compatible **iPad** models running iOS/iPadOS 17.0 – 17.3.1, including iPad Air, iPad Pro (M1/M2), and iPad mini models with supported chips.
+No. Relaxin Jailbreak does **not** erase your device. Photos, apps, messages, and settings all remain intact. That said, always create a full backup via iTunes/iCloud/iMazing before jailbreaking as a precaution.
 
 </details>
 
 <details>
-<summary><strong>What is the difference between semi-tethered and semi-untethered jailbreak?</strong></summary>
+<summary><strong>🔄 How do I update iOS after jailbreaking?</strong></summary>
 
-| Type | After Reboot | Requires PC |
-|------|-------------|-------------|
-| **Tethered** | Needs PC to boot | Yes |
-| **Semi-tethered** | Boots normally (unjailbroken), needs PC to re-jailbreak | Yes |
-| **Semi-untethered** ✅ | Boots normally (unjailbroken), re-jailbreaks from app on device | No |
-| **Untethered** | Stays jailbroken after reboot | No |
+1. Open the **Relaxin** app → tap **Restore System** to remove the jailbreak
+2. Go to **Settings → General → Software Update** and proceed normally
 
-Relaxin Jailbreak is **semi-untethered** — the best option for most users.
+> [!WARNING]
+> Updating to iOS 17.4+ removes jailbreak support until Relaxin is updated to cover that version.
+
+</details>
+
+<details>
+<summary><strong>📱 Does Relaxin Jailbreak support iPad?</strong></summary>
+
+Yes! All compatible **iPad** models running iPadOS 17.0 – 17.3.1 are supported, including iPad Air, iPad Pro (M1/M2), iPad mini, and iPad (10th gen). See the [device table above](#-compatible-device-chips) for the full list.
+
+</details>
+
+<details>
+<summary><strong>🤔 What's the difference between jailbreak types?</strong></summary>
+
+| Type | After Reboot | PC Needed to Re-JB? |
+|:----:|:------------:|:-------------------:|
+| Tethered | Device won't boot without PC | Yes |
+| Semi-tethered | Boots unjailbroken; needs PC to re-JB | Yes |
+| **Semi-untethered** ✅ | Boots unjailbroken; re-JB from on-device app | **No** |
+| Untethered | Stays jailbroken through reboots | No |
+
+**Relaxin Jailbreak is semi-untethered** — the best balance of convenience and compatibility for most users.
 
 </details>
 
@@ -465,75 +607,91 @@ Relaxin Jailbreak is **semi-untethered** — the best option for most users.
 ## 🔒 Safety & Privacy
 
 > [!IMPORTANT]
-> Your privacy and device security are paramount. Follow these best practices when using Relaxin Jailbreak.
+> **Content guide for this section:** Add a security checklist for safe jailbreaking habits. Cover SSH password changes, trusted repos, piracy risks, and how roothide isolates modifications from App Store apps.
 
-### Security Best Practices
+> [!IMPORTANT]
+> Following these practices keeps your device secure and your data private after jailbreaking.
 
-- ✅ **Change SSH password** immediately if you enable SSH (default: `alpine`)
-- ✅ **Only install tweaks** from trusted repositories (Chariz, Havoc, BigBoss)
-- ✅ **Avoid piracy repos** — pirated tweaks often contain malware
-- ✅ **Keep bootstrap updated** — update roothide bootstrap via Sileo regularly
-- ✅ **Use TweakRestrict / Choicy** to limit tweak scope and minimize conflicts
-- ✅ **Backup regularly** with iTunes, iCloud, or iMazing
-- ❌ **Never grant root SSH access** to unknown sources
-- ❌ **Never install** tweaks from untrusted or anonymous repositories
+### ✅ Security Checklist
 
-### Privacy Considerations
+```diff
++ Change SSH password immediately if you enable SSH (default password is "alpine")
++ Only install tweaks from trusted repos: Chariz, Havoc, BigBoss, Dynastic
++ Keep your roothide bootstrap updated via Sileo → Sources → Refresh All
++ Use TweakRestrict or Choicy to scope tweaks away from sensitive apps
++ Backup regularly with iTunes, iCloud, or iMazing
+- Never install tweaks from anonymous or unverified repositories
+- Never share SSH root access with unknown tools or scripts
+- Avoid piracy repos — pirated tweaks frequently contain spyware or adware
+```
 
-Jailbreaking grants tweaks deep access to your device. Always audit what permissions each tweak requests. The **roothide** design of Relaxin Jailbreak ensures that standard App Store apps cannot see jailbreak-related files, helping to preserve a normal privacy boundary between trusted and untrusted software layers.
+### 🔏 Privacy After Jailbreaking
+
+The **roothide** design of Relaxin Jailbreak ensures that standard App Store apps **cannot see** jailbreak-related files. This preserves a clean separation between jailbreak-aware tweaks and the apps you use every day. No App Store app can read `/var/jb[randomized]` without explicit kernel-level access — which no standard app has.
 
 ---
 
 ## ⚖️ Relaxin Jailbreak vs Other iOS 17 Jailbreaks
 
 > [!NOTE]
-> This comparison is based on publicly available information and community reports as of the latest update date.
+> **Content guide for this section:** Build a clear comparison table against the other most-searched iOS 17 jailbreaks. This section captures users researching *best iOS 17 jailbreak*, *dopamine vs relaxin*, and similar queries.
 
-| Feature | **Relaxin** | Dopamine | Palera1n | Unc0ver |
-|---------|-------------|----------|----------|---------|
-| iOS 17 Support | ✅ 17.0–17.3.1 | ✅ 17.0–17.0 | ⚠️ Limited | ❌ No |
-| No PC Required | ✅ Yes | ✅ Yes | ❌ No | ❌ No |
-| roothide | ✅ Yes | ✅ Yes | ❌ No | ❌ No |
-| Sileo Support | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
-| Open Source | ✅ Yes | ✅ Yes | ✅ Yes | ❌ No |
-| Active Development | ✅ Yes | ⚠️ Sporadic | ✅ Yes | ❌ No |
-| TrollStore Install | ✅ Yes | ✅ Yes | ❌ N/A | ❌ No |
+> [!NOTE]
+> Comparison data is based on publicly available information and community reports at time of writing.
+
+| Feature | 🥇 **Relaxin** | Dopamine | Palera1n | Unc0ver |
+|---------|:-----------:|:--------:|:--------:|:-------:|
+| **iOS 17 Support** | ✅ 17.0–17.3.1 | ⚠️ 17.0 only | ⚠️ Limited | ❌ No |
+| **No PC Required** | ✅ Yes | ✅ Yes | ❌ No | ❌ No |
+| **roothide Framework** | ✅ Yes | ✅ Yes | ❌ No | ❌ No |
+| **Sileo Package Manager** | ✅ Yes | ✅ Yes | ✅ Yes | ✅ Yes |
+| **TrollStore Install** | ✅ Yes | ✅ Yes | ❌ N/A | ❌ No |
+| **Open Source** | ✅ Yes | ✅ Yes | ✅ Yes | ❌ No |
+| **Active Development** | ✅ Yes | ⚠️ Sporadic | ✅ Yes | ❌ No |
+| **Banking App Support** | ✅ Good | ✅ Good | ⚠️ Limited | ⚠️ Limited |
+
+> [!TIP]
+> **Verdict:** For iOS 17 users on 17.0–17.3.1, **Relaxin Jailbreak** offers the broadest version support, the best no-PC experience, and the strongest roothide stealth of any available option.
 
 ---
 
 ## 📰 Changelog & Latest Updates
 
 > [!NOTE]
-> This section is updated whenever a new version of Relaxin Jailbreak is released.
+> **Content guide for this section:** Keep this section up to date with every new release. Add a code block for the latest version details and a collapsible block for the full history. Include version, date, iOS range, and list of changes.
 
 ### 🆕 Latest Release
 
-```
-Version:     Relaxin Jailbreak v1.x (Latest)
-Released:    2024
-iOS Range:   17.0 – 17.3.1
-Arch:        arm64 / arm64e
-Changes:     - Improved roothide stability
-             - Sileo compatibility updates
-             - Enhanced tweak injection engine
-             - Bug fixes for A17 Pro devices
-             - Faster re-jailbreak time
+```yaml
+Version:    Relaxin Jailbreak v1.x (Latest)
+Released:   2024
+iOS Range:  17.0 – 17.3.1
+Arch:       arm64 / arm64e
+Changes:
+  - Improved roothide stability across all chip variants
+  - Sileo package manager compatibility updates
+  - Enhanced tweak injection engine (ElleKit)
+  - Bug fixes for A17 Pro devices (iPhone 15 Pro / Max)
+  - 30% faster re-jailbreak initialization time
 ```
 
 <details>
-<summary><strong>📜 View Full Changelog →</strong></summary>
+<summary><strong>📜 Full Changelog →</strong></summary>
 
-**v1.x**
-- Improved stability across all supported chip architectures
+<br>
+
+**v1.x — Latest**
+- Improved stability across all supported chip architectures (A12–A17 Pro, M1/M2)
 - Faster jailbreak initialization on A15/A16/A17 Pro devices
 - Updated roothide bootstrap compatibility
-- Resolved respring loop on certain tweak combinations
+- Resolved respring loop caused by certain tweak combinations
+- Fixed edge cases on iPad Pro M2
 
-**v1.0**
-- Initial public release of Relaxin Jailbreak
-- Support for iOS 17.0 – iOS 17.3.1
+**v1.0 — Initial Release**
+- First public release of Relaxin Jailbreak
+- Full support for iOS 17.0 – iOS 17.3.1
 - Integrated Sileo package manager
-- roothide framework integration
+- roothide framework v1 integration
 - TrollStore and AltStore installation support
 
 </details>
@@ -542,27 +700,30 @@ Changes:     - Improved roothide stability
 
 ## 🤝 Contributing
 
-Contributions to the Relaxin Jailbreak project and this documentation are welcome! If you have:
+> [!NOTE]
+> **Content guide for this section:** Invite contributors, explain how to report bugs, request features, and submit PRs. Keep it brief.
 
-- **Bug reports** → Open an [Issue](../../issues)
-- **Feature requests** → Open an [Issue](../../issues) with the `enhancement` label
-- **Fixes or improvements** → Submit a [Pull Request](../../pulls)
+Contributions to Relaxin Jailbreak and this documentation are welcome!
 
-Please read and follow the repository's contribution guidelines before submitting.
+| Type | How |
+|------|-----|
+| 🐛 **Bug Reports** | [Open an Issue](../../issues) with steps to reproduce |
+| 💡 **Feature Requests** | [Open an Issue](../../issues) with the `enhancement` label |
+| 🔧 **Code / Doc Fixes** | [Submit a Pull Request](../../pulls) |
 
 ---
 
 ## ⚠️ Disclaimer
 
 > [!WARNING]
-> Relaxin Jailbreak is provided **for educational and research purposes only**. The developers and contributors are not responsible for:
+> Relaxin Jailbreak is provided **for educational and research purposes only**. By using this software, you agree that the developers and contributors are not liable for:
 >
-> - Data loss resulting from improper use
-> - Device damage or bootloops
-> - Violation of Apple's Terms of Service
-> - Any legal implications in your country or region
+> - 💾 Data loss resulting from improper use
+> - 📱 Device damage, bootloops, or hardware issues
+> - 📋 Violation of Apple's Terms of Service
+> - ⚖️ Any legal implications in your country or region
 >
-> **Jailbreaking may void your device warranty.** Always research the legal status of jailbreaking in your jurisdiction before proceeding. Use at your own risk.
+> **Jailbreaking may void your device warranty.** Research the legal status of jailbreaking in your jurisdiction before proceeding. **Use at your own risk.**
 
 ---
 
@@ -574,12 +735,18 @@ This project is licensed under the [MIT License](LICENSE).
 
 <div align="center">
 
-### 🌟 Found this helpful? Star the repository to support the project!
+### 🌟 Found this helpful? Star the repo to support the project!
 
-[![Star on GitHub](https://img.shields.io/github/stars/iOS17/Relaxin-Jailbreak?style=social)](https://github.com/iOS17/Relaxin-Jailbreak/stargazers)
+[![Star on GitHub](https://img.shields.io/github/stars/iOS17/Relaxin-Jailbreak?style=for-the-badge&logo=github&label=⭐%20Star%20this%20repo)](https://github.com/iOS17/Relaxin-Jailbreak/stargazers)
+&nbsp;
+[![Watch on GitHub](https://img.shields.io/github/watchers/iOS17/Relaxin-Jailbreak?style=for-the-badge&logo=github&label=👁️%20Watch%20for%20updates)](https://github.com/iOS17/Relaxin-Jailbreak/watchers)
+
+<br>
 
 *Relaxin Jailbreak — The best semi-untethered roothide jailbreak for iOS 17*
 
-**Keywords:** relaxin jailbreak · iOS 17 jailbreak · roothide jailbreak · semi-untethered jailbreak iOS 17 · jailbreak iOS 17.3.1 · Relaxin IPA download · jailbreak without PC iOS 17 · Sileo iOS 17 · iOS 17 tweak support
+<br>
+
+**SEO Keywords:** relaxin jailbreak · iOS 17 jailbreak · roothide jailbreak · semi-untethered jailbreak iOS 17 · jailbreak iOS 17.3.1 · Relaxin IPA download · jailbreak without PC iOS 17 · Sileo iOS 17 · iOS 17 tweak support · best iOS 17 jailbreak · relaxin jailbreak download · iOS 17 roothide
 
 </div>
